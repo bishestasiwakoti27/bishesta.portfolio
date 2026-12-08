@@ -1,0 +1,597 @@
+[
+ {
+  "id": "shopping-app",
+  "title": "Shopping App – Full-Stack E-commerce Application",
+  "category": "Web Development",
+  "github": "https://github.com/bishestasiwakoti27/Internship-Tasks",
+  "summary": "Full-stack e-commerce app with authentication, product, store and order management, built on documented REST APIs and MongoDB.",
+  "description": "Developed a full-stack e-commerce application featuring user authentication, product browsing, store management, and order processing. Implemented RESTful APIs and integrated a React frontend with a MongoDB database to support efficient data management and seamless application functionality.",
+  "objectives": [
+   "Build a complete e-commerce workflow, from registration to order processing",
+   "Provide clean, documented REST APIs for the React frontend",
+   "Keep data secure and consistent through authentication, validation and error handling"
+  ],
+  "implementation": "The backend runs on Node.js and Express.js with MongoDB and Mongoose for data storage. Authentication uses JWT with bcrypt password hashing, product images are uploaded with Multer to Cloudinary, and the API is documented with Swagger. A React and TypeScript frontend consumes the API through Axios.",
+  "features": [
+   "User registration and login",
+   "JWT authentication and password hashing using bcrypt",
+   "Product management",
+   "User management",
+   "Store management",
+   "Order management",
+   "Product image uploads using Cloudinary and Multer",
+   "RESTful API development",
+   "API documentation using Swagger",
+   "Pagination, validation, and error handling"
+  ],
+  "tech": [
+   "React.js",
+   "TypeScript",
+   "Node.js",
+   "Express.js",
+   "MongoDB",
+   "Mongoose",
+   "Axios",
+   "Swagger",
+   "JWT",
+   "Cloudinary",
+   "Multer"
+  ],
+  "thumb": {
+   "src": "/images/projects/shop.jpg"
+  },
+  "shots": [
+   {
+    "src": "/images/projects/shop.jpg",
+    "caption": "Storefront"
+   },
+   {
+    "src": "/images/projects/admin.jpg",
+    "caption": "Admin dashboard"
+   },
+   {
+    "src": "/images/projects/swagger.jpg",
+    "caption": "API documentation (Swagger)"
+   },
+   {
+    "src": "/images/projects/shop-cart.jpg",
+    "caption": "Shopping cart and order summary"
+   }
+  ],
+  "live": ""
+ },
+ {
+  "id": "corexa",
+  "title": "Corexa – Online Gaming Store",
+  "category": "Web Development",
+  "github": "https://github.com/bishestasiwakoti27/corexaproject",
+  "summary": "Online gaming store with product browsing, cart, orders, returns and payment integration, built with Java, JSP and Servlets.",
+  "description": "Developed an online gaming e-commerce platform that enables users to browse gaming products, manage shopping carts, place orders, and handle product returns. Focused on server-side development, database integration, and implementing essential e-commerce functionalities.",
+  "objectives": [
+   "Deliver the core shopping journey: browse, add to cart, order and return",
+   "Practise server-side development with a relational database",
+   "Integrate a payment gateway into the checkout flow"
+  ],
+  "implementation": "A server-side Java web application built with JSP and Servlets, packaged with Maven and run on Apache Tomcat, with MySQL for data. HTML, CSS and JavaScript provide the interface.",
+  "features": [
+   "User authentication and authorization",
+   "Product browsing and management",
+   "Shopping cart functionality",
+   "Order processing and management",
+   "Product return management",
+   "Payment gateway integration"
+  ],
+  "tech": [
+   "Java",
+   "JSP",
+   "Servlets",
+   "MySQL",
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Maven",
+   "Apache Tomcat"
+  ],
+  "thumb": {
+   "src": "/images/projects/game.jpg"
+  },
+  "shots": [
+   {
+    "src": "/images/projects/game.jpg",
+    "caption": "Gaming storefront"
+   },
+   {
+    "src": "/images/projects/game-cart.jpg",
+    "caption": "Cart and payment options"
+   },
+   {
+    "src": "/images/projects/game-orders.jpg",
+    "caption": "Orders and returns"
+   }
+  ],
+  "live": ""
+ },
+ {
+  "id": "hotel-booking",
+  "title": "Hotel Booking Management System",
+  "category": "Software Development",
+  "github": "https://github.com/bishestasiwakoti27",
+  "summary": "Software engineering project covering hotel reservations, rooms and customers, with full UML and DFD documentation.",
+  "description": "Developed a hotel booking management system as a software engineering project to organize hotel reservations, room availability, customer information, and booking operations. The project involved system analysis, software design, workflow modelling, and technical documentation.",
+  "objectives": [
+   "Analyse the requirements of a hotel booking operation",
+   "Model the system’s workflow, data and structure with standard diagrams",
+   "Produce clear software design documentation"
+  ],
+  "implementation": "The system was analysed and designed using structured software engineering methods. Its workflow and structure are documented with activity, sequence, use case and class diagrams, along with data flow diagrams (DFDs) and other UML diagrams.",
+  "features": [
+   "Hotel and room management",
+   "Customer information management",
+   "Room reservation management",
+   "Booking workflow",
+   "Software requirements analysis",
+   "System design and documentation",
+   "Activity, sequence, use case and class diagrams",
+   "Other relevant UML diagrams"
+  ],
+  "tech": [
+   "Systems analysis",
+   "UML",
+   "DFD",
+   "Software documentation"
+  ],
+  "learned": [
+   "Data flow diagrams (DFDs) and how they show data moving through a system",
+   "UML modelling with activity, sequence, use case and class diagrams",
+   "Requirements analysis and structured technical documentation"
+  ],
+  "thumb": {
+   "src": "/images/projects/hotel.jpg"
+  },
+  "shots": [
+   {
+    "src": "/images/projects/hotel.jpg",
+    "caption": "Room search and booking"
+   },
+   {
+    "src": "/images/projects/hotel-bookings.jpg",
+    "caption": "Reservations dashboard"
+   }
+  ],
+  "diagrams": [
+   {
+    "src": "/images/projects/hotel-activity.jpg",
+    "caption": "Activity diagram"
+   },
+   {
+    "src": "/images/projects/hotel-sequence.jpg",
+    "caption": "Sequence diagram"
+   },
+   {
+    "src": "/images/projects/hotel-usecase.jpg",
+    "caption": "Use case diagram"
+   },
+   {
+    "src": "/images/projects/hotel-class.jpg",
+    "caption": "Class diagram"
+   },
+   {
+    "src": "/images/projects/hotel-dfd.jpg",
+    "caption": "Data flow diagram (DFD)"
+   }
+  ],
+  "live": ""
+ },
+ {
+  "id": "wecare",
+  "title": "WeCare – Billing Management System",
+  "category": "Software Development",
+  "github": "https://github.com/bishestasiwakoti27",
+  "summary": "Billing application that automates product billing, quantities, 13% VAT, selling prices and free quantities.",
+  "description": "Developed a billing management application designed to simplify product billing, quantity management, sales calculations, and VAT calculations. Implemented custom business rules to automate pricing and billing operations.",
+  "objectives": [
+   "Simplify day-to-day product billing",
+   "Automate pricing, VAT and free-quantity calculations",
+   "Apply custom business rules consistently on every bill"
+  ],
+  "implementation": "Custom business rules drive every calculation, so each bill is produced automatically from the cost price and purchased quantity.",
+  "features": [
+   "Product billing",
+   "Quantity management",
+   "VAT calculation at 13%",
+   "Selling price calculation based on cost price",
+   "Free quantity calculation",
+   "Automated billing calculations"
+  ],
+  "logic": [
+   "VAT = 13%",
+   "Selling price = Cost price × 3",
+   "Free quantity = Purchased quantity ÷ 3 (whole-number result)"
+  ],
+  "tech": [
+   "Billing logic",
+   "VAT calculation",
+   "Automation"
+  ],
+  "thumb": {
+   "src": "/images/projects/bill.jpg"
+  },
+  "shots": [
+   {
+    "src": "/images/projects/bill.jpg",
+    "caption": "Billing screen with automated VAT and pricing"
+   },
+   {
+    "src": "/images/projects/bill-print.jpg",
+    "caption": "Printed bill with VAT breakdown"
+   }
+  ],
+  "live": ""
+ },
+ {
+  "id": "gym",
+  "title": "Gym Management System",
+  "category": "Software Development",
+  "github": "https://github.com/bishestasiwakoti27",
+  "summary": "Java and JavaScript application for member registration, membership records and gym administration.",
+  "description": "Developed a Gym Management System using Java and JavaScript to organize gym operations and manage member-related information. The application focuses on simplifying administrative activities and maintaining structured gym records.",
+  "objectives": [
+   "Replace scattered paperwork with structured member records",
+   "Simplify routine gym administration"
+  ],
+  "implementation": "Built with Java and JavaScript to register members, store their information and keep membership records organised.",
+  "features": [
+   "Member registration",
+   "Member information management",
+   "Membership record management",
+   "Gym administration",
+   "Organized record management"
+  ],
+  "tech": [
+   "Java",
+   "JavaScript"
+  ],
+  "thumb": {
+   "src": "/images/projects/gym.jpg"
+  },
+  "shots": [
+   {
+    "src": "/images/projects/gym.jpg",
+    "caption": "Member management"
+   },
+   {
+    "src": "/images/projects/gym-dash.jpg",
+    "caption": "Dashboard and weekly attendance"
+   }
+  ],
+  "live": ""
+ },
+ {
+  "id": "smart-parking",
+  "title": "Smart Parking System (IoT)",
+  "category": "Software Development",
+  "github": "https://github.com/bishestasiwakoti27",
+  "summary": "IoT project that monitors parking slot availability to make finding a free space faster.",
+  "description": "Developed a Smart Parking System as an IoT project to monitor and manage parking space availability, helping drivers find a free slot quickly and making parking areas easier to manage.",
+  "objectives": [
+   "Monitor the availability of parking slots",
+   "Reduce the time spent searching for a free space",
+   "Make parking areas easier to manage"
+  ],
+  "implementation": "An Internet of Things (IoT) project that senses parking slot status and presents it clearly to users.",
+  "features": [
+   "Parking slot availability monitoring",
+   "Slot status display",
+   "Efficient parking space management"
+  ],
+  "tech": [
+   "IoT"
+  ],
+  "thumb": {
+   "src": "/images/projects/parking.jpg"
+  },
+  "shots": [
+   {
+    "src": "/images/projects/parking.jpg",
+    "caption": "Live slot availability"
+   }
+  ],
+  "live": ""
+ },
+ {
+  "id": "sugandha",
+  "title": "Sugandha – Tea and Coffee Website",
+  "category": "Web Development",
+  "github": "https://github.com/bishestasiwakoti27/projects",
+  "tagline": "“Sip the Purity, Taste Authenticity.”",
+  "summary": "Earthy tea and coffee brand website with product presentation, clean navigation and a cart.",
+  "description": "Designed and developed a website for a tea and coffee brand, focusing on brand identity, product presentation, and a clean user interface. Used an earthy and natural visual theme to communicate freshness, simplicity, and authenticity.",
+  "objectives": [
+   "Express a fresh, natural brand identity through design",
+   "Present teas and coffees clearly and attractively",
+   "Offer simple navigation and a smooth browsing experience"
+  ],
+  "implementation": "Built with HTML, CSS and JavaScript as a multi-page site with a product catalog, a Tea Journal blog, a contact page and a working cart with quantity controls.",
+  "features": [
+   "Natural beige and sage-green color palette",
+   "Product presentation",
+   "Clean navigation",
+   "Minimalist website layout",
+   "Brand-focused visual design",
+   "User-friendly interface"
+  ],
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "thumb": {
+   "src": "/images/projects/sugandha-home.jpg"
+  },
+  "shots": [
+   {
+    "src": "/images/projects/sugandha-home.jpg",
+    "caption": "Home page"
+   },
+   {
+    "src": "/images/projects/sugandha-products.jpg",
+    "caption": "Our products"
+   },
+   {
+    "src": "/images/projects/sugandha-cart.jpg",
+    "caption": "Product details and cart"
+   },
+   {
+    "src": "/images/projects/sugandha-collection.jpg",
+    "caption": "Discover our collection"
+   },
+   {
+    "src": "/images/projects/sugandha-blends.jpg",
+    "caption": "Blends"
+   },
+   {
+    "src": "/images/projects/sugandha-culture.jpg",
+    "caption": "Tea culture in Nepal and footer"
+   }
+  ],
+  "live": ""
+ },
+ {
+  "id": "cassiodor",
+  "title": "Cassiodor – Watch Website",
+  "category": "Web Development",
+  "github": "https://github.com/bishestasiwakoti27/watchwebsite",
+  "summary": "Elegant watch brand website with product browsing, a modern layout and a rose-gold-inspired identity.",
+  "description": "Designed and developed a website for a watch brand, focusing on elegant product presentation, visual identity, and a sophisticated user experience. The website showcases watch collections through a clean, modern, and visually appealing interface with a rose-gold-inspired look.",
+  "objectives": [
+   "Showcase watch collections elegantly",
+   "Create a sophisticated, brand-focused experience",
+   "Make browsing and navigation effortless"
+  ],
+  "implementation": "Built with HTML, CSS and JavaScript, featuring a hero banner, a product slider, product cards and a newsletter signup, all in the original rose-gold-inspired visual style.",
+  "features": [
+   "Watch product presentation",
+   "Product browsing interface",
+   "Modern website layout",
+   "Brand-focused design",
+   "User-friendly navigation",
+   "Elegant visual styling"
+  ],
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "thumb": {
+   "src": "/images/projects/cassiodor-home.jpg"
+  },
+  "shots": [
+   {
+    "src": "/images/projects/cassiodor-home.jpg",
+    "caption": "Home page"
+   },
+   {
+    "src": "/images/projects/cassiodor-products.jpg",
+    "caption": "Classic chronographs"
+   },
+   {
+    "src": "/images/projects/cassiodor-footer.jpg",
+    "caption": "Digital wearables and footer"
+   },
+   {
+    "src": "/images/projects/cassiodor-slider.jpg",
+    "caption": "Featured watch slider"
+   },
+   {
+    "src": "/images/projects/cassiodor-wearables.jpg",
+    "caption": "Digital wearables"
+   }
+  ],
+  "live": ""
+ },
+ {
+  "id": "imagio",
+  "title": "Imagio – Responsive Homepage Design",
+  "category": "UI/UX Design",
+  "github": "https://github.com/bishestasiwakoti27/UI-UX-design",
+  "summary": "Responsive desktop and mobile homepage design with clear hierarchy and consistent components.",
+  "description": "Designed a modern and user-friendly homepage for Imagio, focusing on responsive desktop and mobile layouts. Applied UI/UX design principles to create a visually consistent interface with clear navigation, structured content, and effective visual hierarchy.",
+  "objectives": [
+   "Design a homepage that works well on desktop and mobile",
+   "Establish a clear visual hierarchy and consistent components",
+   "Make navigation simple and intuitive"
+  ],
+  "implementation": "Wireframes were created first, then developed into high-fidelity desktop and mobile designs in Figma using a consistent set of UI components.",
+  "features": [
+   "Desktop homepage design",
+   "Mobile homepage design",
+   "Responsive layout",
+   "Visual hierarchy",
+   "Consistent UI components",
+   "User-friendly navigation"
+  ],
+  "tech": [
+   "Figma",
+   "Wireframing",
+   "UI/UX Design"
+  ],
+  "thumb": {
+   "src": "/images/projects/imagio-1.jpg"
+  },
+  "shots": [
+   {
+    "src": "/images/projects/imagio-desktop.jpg",
+    "caption": "Desktop homepage design"
+   },
+   {
+    "src": "/images/projects/imagio-mobile.jpg",
+    "caption": "Mobile homepage design"
+   },
+   {
+    "src": "/images/projects/imagio-desktop2.jpg",
+    "caption": "Desktop design: collection section"
+   }
+  ],
+  "live": ""
+ },
+ {
+  "id": "powerbi",
+  "title": "Power BI Dashboard – Business Intelligence",
+  "category": "Data Analytics",
+  "github": "https://github.com/bishestasiwakoti27",
+  "summary": "Interactive Power BI dashboard turning raw datasets into KPIs, trends and business insights.",
+  "description": "Created an interactive Power BI dashboard to transform raw datasets into meaningful visual insights. Focused on data visualization, identifying trends, presenting key performance indicators, and supporting data-driven decision-making.",
+  "objectives": [
+   "Turn raw data into clear visual insights",
+   "Present key performance indicators at a glance",
+   "Support data-driven decisions"
+  ],
+  "implementation": "Data was prepared in Excel and modelled in Microsoft Power BI, with interactive visuals and DAX measures where needed.",
+  "features": [
+   "Interactive dashboard visualizations",
+   "KPI presentation",
+   "Data analysis",
+   "Trend identification",
+   "Visual reporting",
+   "Business insights"
+  ],
+  "tech": [
+   "Microsoft Power BI",
+   "Excel",
+   "Data Visualization",
+   "DAX"
+  ],
+  "thumb": {
+   "src": "/images/projects/bi.jpg"
+  },
+  "shots": [
+   {
+    "src": "/images/projects/bi.jpg",
+    "caption": "Interactive dashboard"
+   },
+   {
+    "src": "/images/projects/bi-2.jpg",
+    "caption": "Product performance page"
+   }
+  ],
+  "live": ""
+ },
+ {
+  "id": "smart-data",
+  "title": "Smart Data Discovery",
+  "category": "Data Analytics",
+  "github": "https://github.com/bishestasiwakoti27/smart-data-discovery-",
+  "summary": "Structured data exploration to find patterns, relationships and useful insights in datasets.",
+  "description": "Worked on smart data discovery coursework using an intrusion detection (IDS) network-traffic dataset to understand the data, prepare it, and explore patterns and relationships through statistical analysis and visualisation.",
+  "objectives": [
+   "Understand a network traffic dataset and what each flow represents",
+   "Prepare the data for analysis",
+   "Find patterns and relationships and explain them with clear visuals"
+  ],
+  "implementation": "Carried out in a Python Jupyter Notebook: the dataset was explored and prepared with Pandas, then analysed with SciPy and visualised with Matplotlib and Seaborn, including a correlation heatmap, traffic-type comparisons and a pie chart.",
+  "features": [
+   "Data exploration",
+   "Pattern identification",
+   "Relationship discovery",
+   "Data analysis",
+   "Insight generation",
+   "Data interpretation"
+  ],
+  "tech": [
+   "Python",
+   "Pandas",
+   "Matplotlib",
+   "Seaborn",
+   "SciPy",
+   "Jupyter Notebook"
+  ],
+  "thumb": {
+   "src": "/images/projects/sdd-1.jpg"
+  },
+  "shots": [
+   {
+    "src": "/images/projects/sdd-1.jpg",
+    "caption": "Notebook output: correlation between features"
+   },
+   {
+    "src": "/images/projects/sdd-2.jpg",
+    "caption": "Notebook output: number of traffic types"
+   },
+   {
+    "src": "/images/projects/sdd-4.jpg",
+    "caption": "Notebook output: average packet length by traffic type"
+   },
+   {
+    "src": "/images/projects/sdd-3.jpg",
+    "caption": "Notebook visualisation"
+   },
+   {
+    "src": "/images/projects/sdd-5.jpg",
+    "caption": "Notebook visualisation"
+   }
+  ],
+  "live": ""
+ },
+ {
+  "id": "data-cleaning",
+  "title": "Data Cleaning and Preprocessing",
+  "category": "Data Analytics",
+  "github": "https://github.com/bishestasiwakoti27",
+  "summary": "Preparing raw datasets for analysis by fixing missing values, duplicates and inconsistencies.",
+  "description": "Worked on preparing raw datasets for further analysis by identifying missing values, handling inconsistencies, removing duplicate records, and organizing data into a structured and usable format.",
+  "objectives": [
+   "Improve the quality of raw datasets",
+   "Make data consistent and ready for analysis"
+  ],
+  "implementation": "Python with Pandas and NumPy, along with Microsoft Excel, was used to detect and fix data issues and reshape the data into a clean, structured format.",
+  "features": [
+   "Missing value handling",
+   "Duplicate removal",
+   "Data formatting",
+   "Data transformation",
+   "Data consistency",
+   "Data quality improvement",
+   "Preparing datasets for analysis"
+  ],
+  "tech": [
+   "Python",
+   "Pandas",
+   "NumPy",
+   "Microsoft Excel"
+  ],
+  "thumb": {
+   "src": "/images/projects/clean.jpg"
+  },
+  "shots": [
+   {
+    "src": "/images/projects/clean.jpg",
+    "caption": "Raw data inspection in the notebook"
+   },
+   {
+    "src": "/images/projects/clean-2.jpg",
+    "caption": "Notebook output after cleaning"
+   }
+  ],
+  "live": ""
+ }
+]
